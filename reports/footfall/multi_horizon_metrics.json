@@ -1,0 +1,460 @@
+{
+  "target_h1": {
+    "champion_model": "XGBoost",
+    "validation_metrics": {
+      "mae": 201.75,
+      "rmse": 479.0,
+      "r2": 0.8637,
+      "wape": 25.39,
+      "smape": 49.74,
+      "mape": 349.93,
+      "sample_count": 99214
+    },
+    "test_metrics": {
+      "mae": 138.28,
+      "rmse": 327.83,
+      "r2": 0.8598,
+      "wape": 24.33,
+      "smape": 53.24,
+      "mape": 353.79,
+      "sample_count": 85989
+    },
+    "baselines_test": {
+      "persistence": {
+        "persist_mae": 150.53,
+        "persist_rmse": 352.24,
+        "persist_r2": 0.8382,
+        "persist_wape": 26.49,
+        "persist_smape": 39.58,
+        "persist_mape": 105.52,
+        "persist_sample_count": 85989
+      },
+      "daily_seasonal_naive": {
+        "daily_mae": 224.0,
+        "daily_rmse": 547.87,
+        "daily_r2": 0.6085,
+        "daily_wape": 39.42,
+        "daily_smape": 50.0,
+        "daily_mape": 330.47,
+        "daily_sample_count": 85989
+      },
+      "weekly_seasonal_naive": {
+        "weekly_mae": 220.6,
+        "weekly_rmse": 525.3,
+        "weekly_r2": 0.6401,
+        "weekly_wape": 38.82,
+        "weekly_smape": 50.72,
+        "weekly_mape": 681.32,
+        "weekly_sample_count": 85989
+      }
+    },
+    "residual_quantiles": {
+      "q10_underpredict": -248.38,
+      "q90_overpredict": 232.21
+    },
+    "training_samples": 454703,
+    "test_samples": 85989
+  },
+  "per_location_test_h1": [
+    {
+      "location_name": "Henry Street/Coles Lane/Dunnes",
+      "sample_count": 4415,
+      "mae": 16.43,
+      "rmse": 21.25,
+      "r2": -391.5994,
+      "mape": 1609.08
+    },
+    {
+      "location_name": "Phibsborough Rd/Enniskerry Road",
+      "sample_count": 4415,
+      "mae": 21.97,
+      "rmse": 32.62,
+      "r2": 0.8132,
+      "mape": 62.73
+    },
+    {
+      "location_name": "College Green/Bank Of Ireland",
+      "sample_count": 1894,
+      "mae": 45.85,
+      "rmse": 63.66,
+      "r2": 0.5665,
+      "mape": 110.85
+    },
+    {
+      "location_name": "Richmond st south/Portabello Harbour outbound",
+      "sample_count": 4415,
+      "mae": 54.18,
+      "rmse": 77.55,
+      "r2": 0.7161,
+      "mape": 60.26
+    },
+    {
+      "location_name": "Grand Canal st upp/Clanwilliam place",
+      "sample_count": 4415,
+      "mae": 64.84,
+      "rmse": 110.23,
+      "r2": 0.6276,
+      "mape": 98.35
+    },
+    {
+      "location_name": "Talbot st/Murrays Pharmacy",
+      "sample_count": 4415,
+      "mae": 66.85,
+      "rmse": 95.4,
+      "r2": 0.9135,
+      "mape": 27.29
+    },
+    {
+      "location_name": "Grafton Street / Nassau Street / Suffolk Street",
+      "sample_count": 859,
+      "mae": 78.97,
+      "rmse": 120.25,
+      "r2": 0.8194,
+      "mape": 77.1
+    },
+    {
+      "location_name": "Liffey st/Halfpenny Bridge",
+      "sample_count": 3599,
+      "mae": 79.53,
+      "rmse": 135.54,
+      "r2": 0.9412,
+      "mape": 998.79
+    },
+    {
+      "location_name": "O'Connell St/Parnell St/AIB",
+      "sample_count": 4415,
+      "mae": 85.99,
+      "rmse": 124.81,
+      "r2": 0.9074,
+      "mape": 23.66
+    },
+    {
+      "location_name": "College st/Westmoreland st",
+      "sample_count": 985,
+      "mae": 89.46,
+      "rmse": 130.45,
+      "r2": 0.8711,
+      "mape": 38.4
+    },
+    {
+      "location_name": "Richmond st south/Portabello Harbour inbound",
+      "sample_count": 4415,
+      "mae": 92.4,
+      "rmse": 139.25,
+      "r2": 0.6009,
+      "mape": 53.11
+    },
+    {
+      "location_name": "Mary st/Jervis st",
+      "sample_count": 4415,
+      "mae": 103.27,
+      "rmse": 162.08,
+      "r2": 0.8349,
+      "mape": 98.93
+    },
+    {
+      "location_name": "College Green/Church Lane",
+      "sample_count": 4415,
+      "mae": 105.44,
+      "rmse": 140.95,
+      "r2": 0.8995,
+      "mape": 38.35
+    },
+    {
+      "location_name": "D'olier st/Burgh Quay",
+      "sample_count": 4415,
+      "mae": 107.0,
+      "rmse": 152.16,
+      "r2": 0.8767,
+      "mape": 52.01
+    },
+    {
+      "location_name": "Westmoreland Street West/Carrolls",
+      "sample_count": 4415,
+      "mae": 122.43,
+      "rmse": 170.09,
+      "r2": 0.8904,
+      "mape": 100.33
+    },
+    {
+      "location_name": "Bachelors walk/Bachelors way",
+      "sample_count": 4415,
+      "mae": 130.9,
+      "rmse": 352.59,
+      "r2": 0.4834,
+      "mape": 1609.34
+    },
+    {
+      "location_name": "Aston Quay/Fitzgeralds",
+      "sample_count": 4415,
+      "mae": 133.4,
+      "rmse": 253.21,
+      "r2": 0.8465,
+      "mape": 94.03
+    },
+    {
+      "location_name": "Grand Canal st upp/Clanwilliam place/Google",
+      "sample_count": 4415,
+      "mae": 160.41,
+      "rmse": 759.18,
+      "r2": 0.1728,
+      "mape": 1645.32
+    },
+    {
+      "location_name": "Grafton st/Monsoon",
+      "sample_count": 3791,
+      "mae": 236.58,
+      "rmse": 381.09,
+      "r2": 0.8874,
+      "mape": 155.39
+    },
+    {
+      "location_name": "Capel st/Mary street",
+      "sample_count": 4415,
+      "mae": 252.18,
+      "rmse": 371.5,
+      "r2": 0.7603,
+      "mape": 68.32
+    },
+    {
+      "location_name": "Grafton Street/CompuB",
+      "sample_count": 4221,
+      "mae": 385.39,
+      "rmse": 557.48,
+      "r2": 0.7916,
+      "mape": 86.54
+    },
+    {
+      "location_name": "North Wall Quay/Samuel Beckett bridge West",
+      "sample_count": 4415,
+      "mae": 484.18,
+      "rmse": 763.72,
+      "r2": 0.8683,
+      "mape": 148.05
+    }
+  ],
+  "target_h3": {
+    "champion_model": "XGBoost",
+    "validation_metrics": {
+      "mae": 243.86,
+      "rmse": 551.24,
+      "r2": 0.8195,
+      "wape": 30.69,
+      "smape": 55.36,
+      "mape": 536.41,
+      "sample_count": 99190
+    },
+    "test_metrics": {
+      "mae": 167.32,
+      "rmse": 369.17,
+      "r2": 0.8223,
+      "wape": 29.43,
+      "smape": 58.25,
+      "mape": 489.29,
+      "sample_count": 85935
+    },
+    "baselines_test": {
+      "persistence": {
+        "persist_mae": 308.65,
+        "persist_rmse": 609.74,
+        "persist_r2": 0.5152,
+        "persist_wape": 54.28,
+        "persist_smape": 70.5,
+        "persist_mape": 257.71,
+        "persist_sample_count": 85935
+      },
+      "daily_seasonal_naive": {
+        "daily_mae": 344.45,
+        "daily_rmse": 702.6,
+        "daily_r2": 0.3564,
+        "daily_wape": 60.58,
+        "daily_smape": 73.93,
+        "daily_mape": 408.6,
+        "daily_sample_count": 85935
+      },
+      "weekly_seasonal_naive": {
+        "weekly_mae": 348.53,
+        "weekly_rmse": 696.68,
+        "weekly_r2": 0.3672,
+        "weekly_wape": 61.3,
+        "weekly_smape": 76.1,
+        "weekly_mape": 783.46,
+        "weekly_sample_count": 85935
+      }
+    },
+    "residual_quantiles": {
+      "q10_underpredict": -323.8,
+      "q90_overpredict": 278.84
+    },
+    "training_samples": 454627,
+    "test_samples": 85935
+  },
+  "target_h6": {
+    "champion_model": "XGBoost",
+    "validation_metrics": {
+      "mae": 260.83,
+      "rmse": 593.8,
+      "r2": 0.7906,
+      "wape": 32.85,
+      "smape": 58.38,
+      "mape": 615.42,
+      "sample_count": 99154
+    },
+    "test_metrics": {
+      "mae": 180.72,
+      "rmse": 412.2,
+      "r2": 0.7786,
+      "wape": 31.77,
+      "smape": 60.78,
+      "mape": 544.49,
+      "sample_count": 85854
+    },
+    "baselines_test": {
+      "persistence": {
+        "persist_mae": 511.87,
+        "persist_rmse": 911.08,
+        "persist_r2": -0.0818,
+        "persist_wape": 89.97,
+        "persist_smape": 97.09,
+        "persist_mape": 588.37,
+        "persist_sample_count": 85854
+      },
+      "daily_seasonal_naive": {
+        "daily_mae": 528.74,
+        "daily_rmse": 948.43,
+        "daily_r2": -0.1724,
+        "daily_wape": 92.94,
+        "daily_smape": 98.83,
+        "daily_mape": 706.22,
+        "daily_sample_count": 85854
+      },
+      "weekly_seasonal_naive": {
+        "weekly_mae": 535.01,
+        "weekly_rmse": 951.76,
+        "weekly_r2": -0.1806,
+        "weekly_wape": 94.04,
+        "weekly_smape": 100.44,
+        "weekly_mape": 1069.23,
+        "weekly_sample_count": 85854
+      }
+    },
+    "residual_quantiles": {
+      "q10_underpredict": -344.64,
+      "q90_overpredict": 297.74
+    },
+    "training_samples": 454524,
+    "test_samples": 85854
+  },
+  "target_h12": {
+    "champion_model": "XGBoost",
+    "validation_metrics": {
+      "mae": 270.43,
+      "rmse": 630.67,
+      "r2": 0.7638,
+      "wape": 34.06,
+      "smape": 60.24,
+      "mape": 664.14,
+      "sample_count": 99082
+    },
+    "test_metrics": {
+      "mae": 192.02,
+      "rmse": 450.13,
+      "r2": 0.7358,
+      "wape": 33.77,
+      "smape": 63.11,
+      "mape": 643.64,
+      "sample_count": 85692
+    },
+    "baselines_test": {
+      "persistence": {
+        "persist_mae": 708.62,
+        "persist_rmse": 1203.53,
+        "persist_r2": -0.8886,
+        "persist_wape": 124.64,
+        "persist_smape": 112.39,
+        "persist_mape": 1050.19,
+        "persist_sample_count": 85692
+      },
+      "daily_seasonal_naive": {
+        "daily_mae": 716.38,
+        "daily_rmse": 1218.33,
+        "daily_r2": -0.9354,
+        "daily_wape": 126.0,
+        "daily_smape": 113.17,
+        "daily_mape": 1234.36,
+        "daily_sample_count": 85692
+      },
+      "weekly_seasonal_naive": {
+        "weekly_mae": 724.52,
+        "weekly_rmse": 1226.65,
+        "weekly_r2": -0.9619,
+        "weekly_wape": 127.43,
+        "weekly_smape": 114.84,
+        "weekly_mape": 1515.39,
+        "weekly_sample_count": 85692
+      }
+    },
+    "residual_quantiles": {
+      "q10_underpredict": -358.33,
+      "q90_overpredict": 280.13
+    },
+    "training_samples": 454329,
+    "test_samples": 85692
+  },
+  "target_h24": {
+    "champion_model": "XGBoost",
+    "validation_metrics": {
+      "mae": 243.93,
+      "rmse": 614.84,
+      "r2": 0.7759,
+      "wape": 30.65,
+      "smape": 52.48,
+      "mape": 584.18,
+      "sample_count": 98938
+    },
+    "test_metrics": {
+      "mae": 172.39,
+      "rmse": 440.01,
+      "r2": 0.7468,
+      "wape": 30.39,
+      "smape": 55.52,
+      "mape": 561.55,
+      "sample_count": 85370
+    },
+    "baselines_test": {
+      "persistence": {
+        "persist_mae": 185.52,
+        "persist_rmse": 510.84,
+        "persist_r2": 0.6587,
+        "persist_wape": 32.7,
+        "persist_smape": 40.31,
+        "persist_mape": 300.66,
+        "persist_sample_count": 85368
+      },
+      "daily_seasonal_naive": {
+        "daily_mae": 243.19,
+        "daily_rmse": 655.09,
+        "daily_r2": 0.4388,
+        "daily_wape": 42.87,
+        "daily_smape": 49.17,
+        "daily_mape": 501.7,
+        "daily_sample_count": 85370
+      },
+      "weekly_seasonal_naive": {
+        "weekly_mae": 216.14,
+        "weekly_rmse": 571.59,
+        "weekly_r2": 0.5727,
+        "weekly_wape": 38.1,
+        "weekly_smape": 45.17,
+        "weekly_mape": 689.71,
+        "weekly_sample_count": 85370
+      }
+    },
+    "residual_quantiles": {
+      "q10_underpredict": -307.21,
+      "q90_overpredict": 242.0
+    },
+    "training_samples": 453968,
+    "test_samples": 85370
+  }
+}

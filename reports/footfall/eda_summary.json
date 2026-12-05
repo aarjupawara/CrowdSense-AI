@@ -1,0 +1,14 @@
+{
+  "total_records": 692945,
+  "valid_records": 463730,
+  "missing_records": 229215,
+  "missing_percentage": 33.08,
+  "start_date": "2023-01-01 00:00:00",
+  "end_date": "2024-12-31 23:00:00",
+  "unique_locations": 41,
+  "mean_footfall": 1122.09,
+  "median_footfall": 381.0,
+  "std_footfall": 1899.55,
+  "max_footfall": 23785.0,
+  "min_footfall": 0.0
+}

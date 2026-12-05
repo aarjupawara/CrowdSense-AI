@@ -1,0 +1,23 @@
+{
+  "model_architecture": "CSRNet (VGG-16 + Dilated Convolutions)",
+  "framework": "PyTorch",
+  "epochs_trained": 12,
+  "training_duration_seconds": 100.57,
+  "batch_size": 2,
+  "learning_rate": 1e-05,
+  "input_resolution": [
+    256,
+    256
+  ],
+  "test_metrics": {
+    "mae": 55.9,
+    "rmse": 55.9,
+    "mape": 85.99,
+    "sample_count": 2,
+    "max_error": 55.92,
+    "min_error": 55.87
+  },
+  "device": "cpu",
+  "dataset_name": "UCF-QNRF Calibration Suite",
+  "output_type": "continuous_density_map"
+}
