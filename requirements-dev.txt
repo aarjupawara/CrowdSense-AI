@@ -1,0 +1,3 @@
+# CrowdSense - Development, Linting & QA Dependencies
+-r requirements.txt
+ruff>=0.17.0

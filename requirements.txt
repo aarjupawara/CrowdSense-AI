@@ -23,6 +23,12 @@ python-multipart>=0.0.9
 python-dotenv>=1.0.1
 requests>=2.31.0
 
+# Authentication, Security & Database Drivers
+argon2-cffi>=25.1.0
+PyJWT>=2.15.0
+psycopg[binary]>=3.3.0
+aiosqlite>=0.22.0
+
 # Database & ORM
 SQLAlchemy>=2.0.0
 alembic>=1.13.0
